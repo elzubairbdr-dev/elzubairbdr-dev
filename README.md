@@ -8,7 +8,7 @@
 
 🌱 I'm currently learning advanced NestJS, software architecture, distributed systems, cloud computing, and DevOps.
 
-💬 Ask me about JavaScript, Node.js, NestJS, Express.js, React.js, Next.js, REST APIs, PostgreSQL, and MongoDB.
+💬 Ask me about JavaScript, Node.js, NestJS, Express.js, React.js, Next.js, REST APIs, PostgreSQL, MongoDB, and Prisma.
 
 ⚡ I love turning real-world problems into practical software solutions, one line of code at a time.
 
@@ -26,6 +26,7 @@
 ![React](https://img.shields.io/badge/react-%2320232A.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE.svg?style=for-the-badge&logo=Prisma&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
